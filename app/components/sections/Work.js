@@ -42,7 +42,7 @@ export default function Work({
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={item.image}
-                    alt=""
+                    alt={item.imageAlt || ""}
                     width={1200}
                     height={800}
                     loading="lazy"

@@ -1,20 +1,35 @@
+import Crumbs from "../components/Crumbs";
+import JsonLd from "../components/JsonLd";
 import PageEnd from "../components/PageEnd";
 import PageHero from "../components/PageHero";
 import { COMPANY, MAIL } from "../content";
+import { breadcrumbJsonLd, pageMetadata } from "../seo";
 
-export const metadata = {
-  title: "Privacy",
+export const metadata = pageMetadata({
+  title: "Privacy Policy for the Trilolabs Marketing Website",
   description:
-    "How TRILOLABS TECHNOLOGIES LLP handles information on trilolabs.com.",
-  alternates: { canonical: "/privacy" },
-};
+    "How TRILOLABS TECHNOLOGIES LLP handles information on trilolabs.com, what the booking form does on your device, and what this marketing site does not store.",
+  path: "/privacy",
+});
 
 export default function PrivacyPage() {
   return (
     <main id="main">
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", path: "/" },
+          { name: "Privacy", path: "/privacy" },
+        ])}
+      />
       <PageHero
         title="Privacy"
         support="What this site collects, and what it does not."
+      />
+      <Crumbs
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Privacy", path: "/privacy" },
+        ]}
       />
 
       <article className="legal wrap">

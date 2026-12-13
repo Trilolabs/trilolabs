@@ -22,7 +22,7 @@ export default function About() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={ABOUT.panel}
-            alt=""
+            alt={ABOUT.panelAlt}
             width={1200}
             height={800}
             loading="lazy"

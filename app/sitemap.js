@@ -1,8 +1,9 @@
 import { BLOG, WORK } from "./content";
+import { CONTENT_UPDATED } from "./seo";
 import { SITE_URL } from "./site";
 
 export default function sitemap() {
-  const lastModified = new Date();
+  const lastModified = CONTENT_UPDATED;
 
   const staticRoutes = [
     "",

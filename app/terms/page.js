@@ -1,19 +1,35 @@
+import Crumbs from "../components/Crumbs";
+import JsonLd from "../components/JsonLd";
 import PageEnd from "../components/PageEnd";
 import PageHero from "../components/PageHero";
 import { COMPANY, MAIL } from "../content";
+import { breadcrumbJsonLd, pageMetadata } from "../seo";
 
-export const metadata = {
-  title: "Terms",
-  description: "Terms for using the Trilolabs marketing site.",
-  alternates: { canonical: "/terms" },
-};
+export const metadata = pageMetadata({
+  title: "Terms of Use for the Trilolabs Website and How to Contact Us",
+  description:
+    "Terms for using the Trilolabs marketing site, including what these pages are for and how to reach TRILOLABS TECHNOLOGIES LLP with a question about them.",
+  path: "/terms",
+});
 
 export default function TermsPage() {
   return (
     <main id="main">
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", path: "/" },
+          { name: "Terms", path: "/terms" },
+        ])}
+      />
       <PageHero
         title="Terms"
         support="How this marketing site may be used."
+      />
+      <Crumbs
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Terms", path: "/terms" },
+        ]}
       />
 
       <article className="legal wrap">

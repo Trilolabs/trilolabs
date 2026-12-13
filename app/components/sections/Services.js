@@ -76,7 +76,7 @@ export default function Services() {
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                       src={item.image}
-                      alt=""
+                      alt={item.imageAlt}
                       width={960}
                       height={640}
                       loading="lazy"

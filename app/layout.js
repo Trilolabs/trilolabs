@@ -19,11 +19,11 @@ const GA_MEASUREMENT_ID = "G-XXCWS4289R";
 export const metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Trilolabs — AI Automation Studio",
+    default: "Custom AI Automation Studio for Founders | Trilolabs",
     template: "%s · Trilolabs",
   },
   description:
-    "We sense where AI fits in your business, uncover the gaps costing you time, and build systems that work — without the guesswork.",
+    "Trilolabs is an AI automation studio for founders. We find where AI fits, build the system, launch it without freezing daily work, and keep refining it.",
   applicationName: "Trilolabs",
   authors: [{ name: COMPANY.legalName, url: siteUrl }],
   creator: COMPANY.legalName,
@@ -50,9 +50,9 @@ export const metadata = {
     locale: "en_US",
     url: siteUrl,
     siteName: "Trilolabs",
-    title: "Trilolabs — AI Automation Studio",
+    title: "Custom AI Automation Studio for Founders | Trilolabs",
     description:
-      "We sense where AI fits in your business and build systems that work — without the guesswork.",
+      "Trilolabs is an AI automation studio for founders. We find where AI fits, build the system, launch it without freezing daily work, and keep refining it.",
     images: [
       {
         url: "/brand/og-share.png",
@@ -64,9 +64,9 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Trilolabs — AI Automation Studio",
+    title: "Custom AI Automation Studio for Founders | Trilolabs",
     description:
-      "AI automation and product systems for teams that need measurable results.",
+      "Trilolabs is an AI automation studio for founders. We find where AI fits, build the system, launch it without freezing daily work, and keep refining it.",
     images: [{ url: "/brand/og-share.png", alt: "Trilolabs logo" }],
   },
   icons: {

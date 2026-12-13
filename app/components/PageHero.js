@@ -1,15 +1,6 @@
 import BrandMarquee from "./BrandMarquee";
 import { HERO } from "../content";
 
-function spacedTitle(title) {
-  return title.split("").map((ch, i) => {
-    if (ch === " ") {
-      return <span key={`sp-${i}`} className="page-hero__space" />;
-    }
-    return <span key={`${ch}-${i}`}>{ch}</span>;
-  });
-}
-
 export default function PageHero({
   title,
   support,
@@ -42,7 +33,7 @@ export default function PageHero({
       {countBadge ? <p className="page-hero__count">{countBadge}</p> : null}
 
       <div className="page-hero__content">
-        <h1 className="page-hero__title">{spacedTitle(title)}</h1>
+        <h1 className="page-hero__title">{title}</h1>
         {support ? <p className="page-hero__support">{support}</p> : null}
         <div className="page-hero__actions">
           <a className="btn btn--pill" href={primaryCta.href}>

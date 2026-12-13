@@ -29,7 +29,10 @@ export default function Hero() {
       <div className="hero__grain" aria-hidden="true" />
 
       <div className="hero__content">
-        <h1 className="hero__brand">{HERO.brand}</h1>
+        <h1 className="hero__brand">
+          <span className="hero__brand-name">{HERO.brand}</span>
+          <span className="hero__offer">{HERO.offer}</span>
+        </h1>
         <p className="hero__support">{HERO.support}</p>
         <div className="hero__actions">
           <a className="btn btn--pill" href={HERO.primaryCta.href}>

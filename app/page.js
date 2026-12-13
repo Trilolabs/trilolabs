@@ -7,10 +7,14 @@ import Services from "./components/sections/Services";
 import SiteFooter from "./components/sections/SiteFooter";
 import Work from "./components/sections/Work";
 import Why from "./components/sections/Why";
+import { pageMetadata } from "./seo";
 
-export const metadata = {
-  alternates: { canonical: "/" },
-};
+export const metadata = pageMetadata({
+  title: "Custom AI Automation Studio for Founders | Trilolabs",
+  description:
+    "Trilolabs is an AI automation studio for founders. We find where AI fits, build the system, launch it without freezing daily work, and keep refining it.",
+  path: "/",
+});
 
 export default function Page() {
   return (

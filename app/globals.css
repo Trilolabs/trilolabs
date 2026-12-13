@@ -407,12 +407,28 @@ ol {
 
 .hero__brand {
   margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.7rem;
   color: var(--color-ink);
   font-family: var(--font-display);
-  font-size: var(--text-display);
   font-weight: 800;
+}
+
+.hero__brand-name {
+  font-size: var(--text-display);
   letter-spacing: -0.03em;
   line-height: 0.95;
+}
+
+.hero__offer {
+  color: rgba(255, 255, 255, 0.78);
+  font-size: clamp(0.95rem, 1.5vw, 1.125rem);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1.3;
+  text-transform: uppercase;
 }
 
 .hero__support {
@@ -1470,12 +1486,57 @@ ol {
   text-transform: uppercase;
 }
 
-.page-hero__title > span {
-  display: inline-block;
+.crumbs {
+  padding-top: 1.25rem;
 }
 
-.page-hero__space {
-  width: 0.35em;
+.case-detail-hero .crumbs,
+.article .crumbs {
+  padding: 0 0 1.25rem;
+}
+
+.crumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.65rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--color-ink-faint);
+  font-size: var(--text-sm);
+}
+
+.crumbs li:not(:last-child)::after {
+  content: "/";
+  margin-left: 0.65rem;
+  color: var(--color-ink-faint);
+}
+
+.crumbs a {
+  color: var(--color-ink-muted);
+}
+
+.related {
+  margin: 2.5rem 0 0;
+}
+
+.related__title {
+  margin: 0 0 0.75rem;
+  color: var(--color-ink);
+  font-size: var(--text-base);
+  font-weight: 700;
+}
+
+.related ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.related a {
+  color: var(--color-ink-muted);
 }
 
 .page-hero__support {

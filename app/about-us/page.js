@@ -1,24 +1,40 @@
+import Crumbs from "../components/Crumbs";
+import JsonLd from "../components/JsonLd";
 import PageEnd from "../components/PageEnd";
 import SectionBadgeMark from "../components/SectionBadgeMark";
 import PageHero from "../components/PageHero";
 import { ABOUT_PAGE } from "../content";
+import { breadcrumbJsonLd, pageMetadata } from "../seo";
 
-export const metadata = {
-  title: "About us",
-  description: ABOUT_PAGE.whoWeAre.body,
-  alternates: { canonical: "/about-us" },
-};
+export const metadata = pageMetadata({
+  title: "About Trilolabs, an AI Automation Studio in Hyderabad",
+  description:
+    "Trilolabs is an AI automation studio in Hyderabad. We work one-to-one with founders, from the first workflow audit through launch and ongoing refinement.",
+  path: "/about-us",
+});
 
 export default function AboutUsPage() {
   const { hero, whoWeAre, proofs } = ABOUT_PAGE;
 
   return (
     <main id="main">
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", path: "/" },
+          { name: "About us", path: "/about-us" },
+        ])}
+      />
       <PageHero
         title={hero.title}
         support={hero.support}
         countBadge={hero.countBadge}
         showBrands
+      />
+      <Crumbs
+        items={[
+          { name: "Home", path: "/" },
+          { name: "About us", path: "/about-us" },
+        ]}
       />
 
       <section className="who wrap" id="about" aria-label="Who we are">
