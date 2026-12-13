@@ -25,7 +25,7 @@ export default function BlogPage() {
                 <div className="blog-card__meta">
                   <span className="blog-card__tag">{post.tag}</span>
                   <span>{post.readTime}</span>
-                  <span>{post.date}</span>
+                  {post.date ? <span>{post.date}</span> : null}
                 </div>
                 <h2 className="blog-card__title">{post.title}</h2>
                 <p className="blog-card__excerpt">{post.excerpt}</p>

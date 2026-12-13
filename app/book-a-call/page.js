@@ -16,7 +16,6 @@ export default function BookACallPage() {
       <PageHero
         title={BOOK_CALL.title}
         support={BOOK_CALL.support}
-        countBadge="01 / 01"
         showWave
       />
 

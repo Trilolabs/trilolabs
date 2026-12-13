@@ -43,7 +43,7 @@ Confirmed capabilities reflected in public work:
 
 Constraints / open product facts:
 
-- About-page and homepage numeric metrics currently in the site (`145+` systems, `1600+` hours, `34%` manual-work reduction, `42` days to ROI, and related case-detail reuse of `145+`) are **template placeholders**, not verified evidence. They must be replaced with real figures the team supplies, or removed until verified. Future work must not invent replacement benchmarks.
+- Aggregate studio metrics (`145+` systems, `1600+` hours, `34%` manual-work reduction, `42` days to ROI, and the Neurasix `145+` reuse) were template placeholders. They were removed from the site until the team supplies verified figures. Future work must not invent replacement benchmarks.
 - Team bios and customer testimonials were intentionally removed; do not reintroduce fabricated people or quotes.
 - Legal entity name and registered address must remain visible site-wide for merchant/compliance.
 
@@ -51,6 +51,7 @@ Constraints / open product facts:
 
 - Name: **Trilolabs** (legal: TRILOLABS TECHNOLOGIES LLP).
 - Binding visual identity constraint (user-stated): Shiva’s blue · vibhuti ash · white; tripundra mark. Do not drift to unrelated agency palettes or prior template (Sentira) residue.
+- House visual language lives in `DESIGN.md` (Tripundra Clarity). Internal products, client builds we own, and subproducts follow that file rather than inventing a second brand.
 - Voice: plain, result-led, anti-jargon; speak to founders who need guidance, not impress peers with stack theater.
 - Brand assets live under `public/brand/` (logo, mark, favicon, OG). Client marks under `public/media/brands/`.
 

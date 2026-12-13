@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-10-02T16:52:04Z",
+  "generatedAt": "2026-12-13T14:40:00Z",
   "title": "Design System: Trilolabs",
   "extensions": {
     "colorMeta": {
@@ -14,6 +14,12 @@
         "role": "neutral",
         "displayName": "Void Elevated",
         "canonical": "#0e1116",
+        "tonalRamp": ["#060606", "#0e1116", "#161b24", "#1e2430", "#2a3344", "#3d4a5c", "#6b7585", "#a8b0bc"]
+      },
+      "void-soft": {
+        "role": "neutral",
+        "displayName": "Void Soft",
+        "canonical": "#161b24",
         "tonalRamp": ["#060606", "#0e1116", "#161b24", "#1e2430", "#2a3344", "#3d4a5c", "#6b7585", "#a8b0bc"]
       },
       "ash-bright": {
@@ -40,6 +46,12 @@
         "canonical": "#3b7ddd",
         "tonalRamp": ["#0a2250", "#132a52", "#0047ab", "#1a5fc4", "#3b7ddd", "#5c93e4", "#8bb4ed", "#c5daf6"]
       },
+      "shiva-soft": {
+        "role": "primary",
+        "displayName": "Shiva Soft",
+        "canonical": "#132a52",
+        "tonalRamp": ["#061428", "#0a2250", "#132a52", "#0047ab", "#1a5fc4", "#3b7ddd", "#6a9fe8", "#b3d0f5"]
+      },
       "cta": {
         "role": "neutral",
         "displayName": "CTA Ash",
@@ -51,6 +63,30 @@
         "displayName": "Ink",
         "canonical": "#ffffff",
         "tonalRamp": ["#060606", "#4a4f57", "#7a7e84", "#a8a498", "#c8c4ba", "#e8e6e0", "#f2f0e8", "#ffffff"]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Ink Muted",
+        "canonical": "rgba(242, 240, 232, 0.72)",
+        "tonalRamp": ["#060606", "#4a4f57", "#7a7e84", "#a8a498", "#c8c4ba", "#e8e6e0", "#f2f0e8", "#ffffff"]
+      },
+      "ink-faint": {
+        "role": "neutral",
+        "displayName": "Ink Faint",
+        "canonical": "rgba(200, 196, 186, 0.82)",
+        "tonalRamp": ["#060606", "#4a4f57", "#7a7e84", "#a8a498", "#c8c4ba", "#e8e6e0", "#f2f0e8", "#ffffff"]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "canonical": "rgba(242, 240, 232, 0.12)",
+        "tonalRamp": ["#060606", "#0e1116", "#161b24", "#2a2f38", "#4a4f57", "#7a7e84", "#c8c4ba", "#f2f0e8"]
+      },
+      "cta-ink": {
+        "role": "neutral",
+        "displayName": "CTA Ink",
+        "canonical": "#060606",
+        "tonalRamp": ["#060606", "#0e1116", "#161b24", "#2a2f38", "#4a4f57", "#7a7e84", "#c8c4ba", "#f2f0e8"]
       }
     },
     "typographyMeta": {
@@ -91,6 +127,11 @@
         "name": "dur-long",
         "value": "480ms",
         "purpose": "Panel open, reveal, marquee-adjacent transitions."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "Keep state change; drop travel. Do not kill useful feedback with a global 0.01ms wipe."
       }
     ],
     "breakpoints": [
@@ -131,7 +172,7 @@
       "refersTo": "card-panel",
       "description": "Tonal panel with hairline border; no shadow.",
       "html": "<article class=\"ds-card\"><p class=\"ds-card__kicker\">Case Study</p><h3 class=\"ds-card__title\">Neurasix</h3><p class=\"ds-card__body\">Full AI stack and product ownership for BFSI workflows.</p></article>",
-      "css": ".ds-card { background: #0e1116; color: #ffffff; border: 1px solid rgba(242,240,232,0.12); border-radius: 1.5rem; padding: 1.25rem; font-family: Manrope, ui-sans-serif, system-ui, sans-serif; } .ds-card__kicker { margin: 0 0 0.5rem; color: rgba(200,196,186,0.64); font-size: 0.75rem; font-weight: 500; } .ds-card__title { margin: 0 0 0.5rem; font-size: 1.5rem; font-weight: 700; letter-spacing: -0.02em; } .ds-card__body { margin: 0; color: rgba(242,240,232,0.72); font-size: 1rem; line-height: 1.55; }"
+      "css": ".ds-card { background: #0e1116; color: #ffffff; border: 1px solid rgba(242,240,232,0.12); border-radius: 1.5rem; padding: 1.25rem; font-family: Manrope, ui-sans-serif, system-ui, sans-serif; } .ds-card__kicker { margin: 0 0 0.5rem; color: rgba(200,196,186,0.82); font-size: 0.75rem; font-weight: 500; } .ds-card__title { margin: 0 0 0.5rem; font-size: 1.5rem; font-weight: 700; letter-spacing: -0.02em; } .ds-card__body { margin: 0; color: rgba(242,240,232,0.72); font-size: 1rem; line-height: 1.55; }"
     },
     {
       "name": "Text Field",
@@ -139,7 +180,7 @@
       "refersTo": null,
       "description": "Product-form field on void with Shiva focus ring.",
       "html": "<label class=\"ds-field\"><span class=\"ds-field__label\">Work email</span><input class=\"ds-field__input\" type=\"email\" placeholder=\"you@company.com\" /></label>",
-      "css": ".ds-field { display: grid; gap: 0.5rem; font-family: Manrope, ui-sans-serif, system-ui, sans-serif; color: #ffffff; } .ds-field__label { font-size: 0.8125rem; font-weight: 500; color: rgba(242,240,232,0.72); } .ds-field__input { min-height: 2.75rem; padding: 0.75rem 1rem; border-radius: 12px; border: 1px solid rgba(242,240,232,0.12); background: #0e1116; color: #ffffff; font: inherit; } .ds-field__input::placeholder { color: rgba(200,196,186,0.64); } .ds-field__input:focus-visible { outline: none; border-color: #3b7ddd; box-shadow: 0 0 0 3px rgba(59,125,221,0.25); }"
+      "css": ".ds-field { display: grid; gap: 0.5rem; font-family: Manrope, ui-sans-serif, system-ui, sans-serif; color: #ffffff; } .ds-field__label { font-size: 0.8125rem; font-weight: 500; color: rgba(242,240,232,0.72); } .ds-field__input { min-height: 2.75rem; padding: 0.75rem 1rem; border-radius: 12px; border: 1px solid rgba(242,240,232,0.12); background: #0e1116; color: #ffffff; font: inherit; } .ds-field__input::placeholder { color: rgba(200,196,186,0.82); } .ds-field__input:focus-visible { outline: none; border-color: #3b7ddd; box-shadow: 0 0 0 3px rgba(59,125,221,0.25); }"
     },
     {
       "name": "Nav CTA",
@@ -164,6 +205,38 @@
       "description": "Quiet section kicker with tripundra mark.",
       "html": "<p class=\"ds-badge\"><svg class=\"ds-badge__mark\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 32 32\" width=\"14\" height=\"14\" aria-hidden=\"true\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#060606\"/><rect x=\"4\" y=\"8\" width=\"24\" height=\"2.5\" fill=\"#f2f0e8\"/><rect x=\"6\" y=\"14.75\" width=\"20\" height=\"2.5\" fill=\"#c8c4ba\"/><rect x=\"8\" y=\"21.5\" width=\"16\" height=\"2.5\" fill=\"#0047ab\"/></svg>Services</p>",
       "css": ".ds-badge { display: inline-flex; align-items: center; gap: 0.45rem; margin: 0; padding: 0.35rem 0.7rem; border-radius: 999px; border: 1px solid rgba(242,240,232,0.12); color: #ffffff; font-family: Manrope, ui-sans-serif, system-ui, sans-serif; font-size: 0.75rem; font-weight: 500; } .ds-badge__mark { flex: none; }"
+    },
+    {
+      "name": "Operate Table",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "Dense table on void with hairline rules; no zebra glow.",
+      "html": "<table class=\"ds-table\"><thead><tr><th>Workflow</th><th>Status</th></tr></thead><tbody><tr><td>Fax intake</td><td>Live</td></tr></tbody></table>",
+      "css": ".ds-table { width: 100%; border-collapse: collapse; color: #ffffff; font-family: Manrope, ui-sans-serif, system-ui, sans-serif; font-size: 0.875rem; } .ds-table th { text-align: left; color: rgba(200,196,186,0.82); font-weight: 500; padding: 0.65rem 0.75rem; border-bottom: 1px solid rgba(242,240,232,0.12); } .ds-table td { padding: 0.75rem; border-bottom: 1px solid rgba(242,240,232,0.12); }"
+    },
+    {
+      "name": "Operate Sidebar",
+      "kind": "nav",
+      "refersTo": null,
+      "description": "Void-elevated rail with quiet labels and one ash primary action.",
+      "html": "<nav class=\"ds-side\" aria-label=\"Product\"><a class=\"ds-side__item is-current\" href=\"#\">Inbox</a><a class=\"ds-side__item\" href=\"#\">Workflows</a><a class=\"ds-side__cta\" href=\"#\">New run</a></nav>",
+      "css": ".ds-side { display: grid; gap: 0.35rem; padding: 1rem; background: #0e1116; border-right: 1px solid rgba(242,240,232,0.12); font-family: Manrope, ui-sans-serif, system-ui, sans-serif; } .ds-side__item { color: rgba(242,240,232,0.72); text-decoration: none; padding: 0.55rem 0.7rem; border-radius: 12px; } .ds-side__item.is-current { color: #ffffff; background: #161b24; } .ds-side__cta { display: inline-flex; justify-content: center; margin-top: 0.75rem; min-height: 2.625rem; padding: 0.75rem 1.15rem; border-radius: 999px; background: #f2f0e8; color: #060606; text-decoration: none; font-size: 0.8125rem; font-weight: 500; }"
+    },
+    {
+      "name": "Status Toast",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "Short status on void-elevated; error uses copy, not color alone.",
+      "html": "<p class=\"ds-toast\" role=\"status\">Saved. Review the cited fields before export.</p>",
+      "css": ".ds-toast { margin: 0; padding: 0.75rem 1rem; border: 1px solid rgba(242,240,232,0.12); border-radius: 12px; background: #0e1116; color: #f2f0e8; font-family: Manrope, ui-sans-serif, system-ui, sans-serif; font-size: 0.875rem; }"
+    },
+    {
+      "name": "Empty State",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "One sentence and one primary action. No fabricated metrics.",
+      "html": "<section class=\"ds-empty\"><h2>No workflows yet</h2><p>Start with one painful handoff.</p><button type=\"button\">Book a call</button></section>",
+      "css": ".ds-empty { display: grid; gap: 0.75rem; max-width: 28rem; color: #ffffff; font-family: Manrope, ui-sans-serif, system-ui, sans-serif; } .ds-empty h2 { margin: 0; font-size: 1.5rem; letter-spacing: -0.02em; } .ds-empty p { margin: 0; color: rgba(242,240,232,0.72); } .ds-empty button { justify-self: start; min-height: 2.625rem; padding: 0.75rem 1.15rem; border: 0; border-radius: 999px; background: #f2f0e8; color: #060606; font: inherit; font-size: 0.8125rem; font-weight: 500; }"
     }
   ],
   "narrative": {

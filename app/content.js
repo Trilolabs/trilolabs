@@ -53,27 +53,27 @@ export const ABOUT = {
   body: "We’re an agency that skips the complexity, focusing only on automation that delivers real, measurable results.",
   cta: { href: BOOK, label: "Book a Demo" },
   panel: "/media/about-panel.webp",
-  panelStat: {
-    value: 145,
-    suffix: "+",
-    label: "Systems Delivered",
-    description: "Custom automation designed around each client’s real needs.",
+  panelProof: {
+    label: "Shipped work",
+    value: "Humana · Neurasix · Outroom",
+    description:
+      "Document intelligence, a BFSI product we own, and our event platform.",
   },
-  stats: [
+  proofs: [
     {
-      value: 1600,
-      suffix: "+",
-      label: "Hours Saved Monthly",
+      href: "/case-studies/humana",
+      label: "Humana",
+      detail: "Vision-language models for faxed clinical documents",
     },
     {
-      value: 34,
-      suffix: "%",
-      label: "Reduction In Manual Work",
+      href: "/case-studies/neurasix",
+      label: "Neurasix",
+      detail: "Full AI stack and product for BFSI workflows",
     },
     {
-      value: 42,
-      suffix: " days",
-      label: "Time To Measurable ROI",
+      href: "/case-studies/outroom",
+      label: "Outroom",
+      detail: "Our event ticketing and management product",
     },
   ],
 };
@@ -90,30 +90,21 @@ export const ABOUT_PAGE = {
     title: "Built by people who get results.",
     body: "We’re an agency that skips the complexity, focusing only on automation that delivers real, measurable results.",
   },
-  metrics: [
+  proofs: [
     {
-      value: 145,
-      suffix: "+",
-      label: "Systems Delivered",
-      description: "Custom automation designed around each client’s real needs.",
+      href: "/case-studies/humana",
+      label: "Humana",
+      detail: "Vision-language models for faxed and clinical document digitization.",
     },
     {
-      value: 1600,
-      suffix: "+",
-      label: "Hours Saved Monthly",
-      description: "Time reclaimed through automated, hands-off workflows.",
+      href: "/case-studies/neurasix",
+      label: "Neurasix",
+      detail: "Full AI stack and product ownership for agentic BFSI workflows.",
     },
     {
-      value: 34,
-      suffix: "%",
-      label: "Reduction In Manual Work",
-      description: "Repetitive tasks replaced with reliable systems.",
-    },
-    {
-      value: 42,
-      suffix: " days",
-      label: "Time To Measurable ROI",
-      description: "Businesses notice measurable impact within weeks.",
+      href: "/case-studies/outroom",
+      label: "Outroom",
+      detail: "Trilolabs-owned event ticketing and management, from publish to door.",
     },
   ],
 };
@@ -165,13 +156,13 @@ export const PROCESS = {
     {
       num: "01",
       title: "Discovery & Audit",
-      timing: "Week 1",
+      timing: "First",
       body: "We analyze your workflows and pinpoint where automation delivers the most measurable value.",
     },
     {
       num: "02",
       title: "Design & Launch",
-      timing: "Weeks 2-4",
+      timing: "Then",
       body: "We build tailored automation systems and roll them out carefully without interrupting daily operations.",
     },
     {
@@ -289,14 +280,14 @@ export const CASES = {
         note: "Research, models, product, and delivery stay in one Trilolabs-led stack.",
       },
       {
-        metric: "145+",
-        label: "Regulators & standards",
-        note: "Domain coverage across accounting, audit, banking, markets, labour, and tax.",
+        metric: "Cited",
+        label: "Source-backed answers",
+        note: "Domain work spans accounting, audit, banking, markets, labour, and tax, with sources the team can check.",
       },
       {
-        metric: "Minutes",
-        label: "To audit-ready output",
-        note: "Workflows that used to take days compress into cited, reviewable answers.",
+        metric: "Reviewable",
+        label: "Audit-ready output",
+        note: "Answers stay cited, so the team can check the source before they use them.",
       },
     ],
   },
@@ -368,11 +359,11 @@ export const FAQ = {
   items: [
     {
       q: "How does implementation work?",
-      a: "Most projects go live within 2 to 4 weeks, depending on the complexity of your existing workflows and tools.",
+      a: "We start with discovery: where the work actually sits, what is worth automating, and what we will not touch. Then we build, launch without freezing daily ops, and keep refining.",
     },
     {
       q: "What is the setup time?",
-      a: "Setup typically takes a few weeks, though timelines vary based on how many systems need to be connected.",
+      a: "Setup depends on how many systems need to connect and how clear the workflow already is. We pin that on the first call and put it in the brief before build starts.",
     },
     {
       q: "What if we need changes?",
@@ -380,11 +371,11 @@ export const FAQ = {
     },
     {
       q: "Do you work with our industry?",
-      a: "Yes, we’ve built automation for e-commerce, marketing, food and beverage, and software businesses across many different niches.",
+      a: "Yes. Public work so far includes healthcare document intake, a BFSI finance and compliance product, and our own event platform. Other industries start the same way: we check whether AI actually fits the workflow.",
     },
     {
       q: "How does pricing work?",
-      a: "Pricing depends on project scope and complexity, and we always share clear, upfront estimates before any work begins.",
+      a: "Scope is agreed on the call and confirmed in writing before work starts.",
     },
     {
       q: "What if our tools change later?",
@@ -411,7 +402,7 @@ export const BLOG = {
       tag: "Article",
       title: "How AI Automation Actually Saves Businesses Time",
       readTime: "06 min read",
-      date: "Aug 26, 2026",
+      date: "",
       excerpt:
         "Where the hours really disappear — and how automation reclaims them without adding another tool your team ignores.",
       body: [
@@ -425,7 +416,7 @@ export const BLOG = {
       tag: "Guide",
       title: "Signs Your Business Needs Automation Now",
       readTime: "05 min read",
-      date: "Aug 27, 2022",
+      date: "",
       excerpt:
         "A practical checklist for spotting bottlenecks that are costing you time before they become hiring problems.",
       body: [
@@ -439,13 +430,13 @@ export const BLOG = {
       tag: "Article",
       title: "The Real ROI Behind AI Automation Projects",
       readTime: "08 min read",
-      date: "May 20, 2024",
+      date: "",
       excerpt:
         "How we measure hours saved, error reduction, and time-to-value — without vanity metrics.",
       body: [
         "ROI shows up as hours returned to the team, fewer stockouts or tickets, and faster cycles from request to done. We baseline those before launch so the win isn’t a feeling.",
-        "Good automation projects pay back inside the first month when scope stays tight. Bloated “AI platforms” that try to do everything rarely do.",
-        "Pick one workflow, ship it, measure it, then expand. That’s how clients see 30-day ROI instead of year-long pilots.",
+        "Tight scope is what makes a project measurable. Bloated “AI platforms” that try to do everything rarely do.",
+        "Pick one workflow, ship it, measure it, then expand. Long pilots that never ship never pay back.",
       ],
     },
     {
@@ -453,13 +444,13 @@ export const BLOG = {
       tag: "Article",
       title: "Why Most Automation Projects Fail Early",
       readTime: "09 min read",
-      date: "Dec 27, 2025",
+      date: "",
       excerpt:
         "The usual traps: wrong scope, no owner, and systems nobody opens after launch day.",
       body: [
         "Projects fail when nobody owns the workflow after go-live, or when the first build tries to automate the entire company at once.",
         "Another trap is skipping training. If operators don’t trust the new path, they’ll keep the old spreadsheet alive in parallel.",
-        "We keep scope narrow, assign an owner, and train in the real tools — so the system sticks past week one.",
+        "We keep scope narrow, assign an owner, and train in the real tools — so the system stays in use after launch.",
       ],
     },
     {
@@ -467,12 +458,12 @@ export const BLOG = {
       tag: "Guide",
       title: "Inside Our Process: From Audit To Automation",
       readTime: "05 min read",
-      date: "Dec 24, 2021",
+      date: "",
       excerpt:
-        "What week one looks like, how we choose what to build first, and how we hand systems back to your team.",
+        "How discovery works, how we choose what to build first, and how we hand systems back to your team.",
       body: [
-        "Week one is discovery: map workflows, time the painful steps, and rank automations by hours saved and risk reduced.",
-        "Weeks two to four are build and careful rollout — integrations, tests, and a launch that doesn’t freeze daily ops.",
+        "Discovery maps the workflows, finds the painful steps, and ranks automations by the work they return and the risk they reduce.",
+        "Build and rollout follow — integrations, tests, and a launch that doesn’t freeze daily ops.",
         "After launch we train and refine. The goal is a system your team runs without us hovering.",
       ],
     },
@@ -481,7 +472,7 @@ export const BLOG = {
       tag: "Insights",
       title: "What Businesses Get Wrong About AI Tools",
       readTime: "07 min read",
-      date: "Apr 30, 2026",
+      date: "",
       excerpt:
         "Buying another AI seat isn’t a strategy. Connecting the work you already do is.",
       body: [
@@ -538,15 +529,15 @@ export const FOOTER = {
       label: "Company",
       links: [
         { href: "/#why", label: "Why us?" },
+        { href: "/privacy", label: "Privacy" },
+        { href: "/terms", label: "Terms" },
       ],
     },
     {
       label: "Connect",
       links: [
-        { href: "#", label: "Instagram" },
-        { href: "#", label: "Twitter" },
-        { href: "#", label: "LinkedIn" },
-        { href: "#", label: "Behance" },
+        { href: "mailto:info@trilolabs.com", label: "info@trilolabs.com" },
+        { href: BOOK, label: "Book a call" },
       ],
     },
   ],

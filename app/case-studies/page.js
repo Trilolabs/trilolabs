@@ -14,7 +14,7 @@ export default function CaseStudiesPage() {
     <main id="main">
       <PageHero
         title="Case Studies"
-        support="From e-commerce to software, see how our automation systems solved real problems and delivered measurable results."
+        support="Humana, Neurasix, and Outroom — the work we can show."
         countBadge={`0${WORK.cases.length}`}
       />
       <Work cases={WORK.cases} showViewAll={false} showHead={false} />

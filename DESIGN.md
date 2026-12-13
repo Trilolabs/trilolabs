@@ -9,7 +9,7 @@ colors:
   ash-bright: "#f2f0e8"
   ink: "#ffffff"
   ink-muted: "rgba(242, 240, 232, 0.72)"
-  ink-faint: "rgba(200, 196, 186, 0.64)"
+  ink-faint: "rgba(200, 196, 186, 0.82)"
   line: "rgba(242, 240, 232, 0.12)"
   shiva-blue: "#0047ab"
   shiva-bright: "#3b7ddd"
@@ -46,6 +46,92 @@ typography:
     fontWeight: 500
     lineHeight: 1
     letterSpacing: "0.01em"
+  small:
+    fontFamily: "Manrope, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "0.875rem"
+    fontWeight: 400
+    lineHeight: 1.45
+  lead:
+    fontFamily: "Manrope, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "1.125rem"
+    fontWeight: 400
+    lineHeight: 1.5
+  subtitle:
+    fontFamily: "Manrope, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "1.25rem"
+    fontWeight: 600
+    lineHeight: 1.3
+  page-title:
+    fontFamily: "Manrope, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(2.75rem, 8vw, 5.5rem)"
+    fontWeight: 800
+    lineHeight: 1.05
+    letterSpacing: "0.08em"
+  xs:
+    fontFamily: "Manrope, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "0.75rem"
+    fontWeight: 500
+    lineHeight: 1.3
+  support-fluid:
+    fontFamily: "Manrope, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(1rem, 1.6vw, 1.125rem)"
+    fontWeight: 400
+    lineHeight: 1.5
+  menu:
+    fontFamily: "Manrope, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(2rem, 7vw, 2.75rem)"
+    fontWeight: 700
+  proof-value:
+    fontFamily: "Manrope, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(3.5rem, 8vw, 5.5rem)"
+    fontWeight: 800
+    lineHeight: 0.92
+    letterSpacing: "-0.04em"
+  proof-line:
+    fontFamily: "Manrope, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(1.35rem, 3.4vw, 2rem)"
+    fontWeight: 700
+    lineHeight: 1.15
+  about-stat:
+    fontFamily: "Manrope, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(1.65rem, 3vw, 2.15rem)"
+    fontWeight: 700
+    lineHeight: 1
+  accordion:
+    fontFamily: "Manrope, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(1.85rem, 3.2vw, 2.35rem)"
+    fontWeight: 700
+    lineHeight: 1
+  process-num:
+    fontFamily: "Manrope, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(4.5rem, 9vw, 6.5rem)"
+    fontWeight: 700
+    lineHeight: 0.85
+  case-name:
+    fontFamily: "Manrope, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(2rem, 4vw, 3rem)"
+    fontWeight: 700
+    lineHeight: 1
+  case-metric:
+    fontFamily: "Manrope, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(3.25rem, 7vw, 5rem)"
+    fontWeight: 700
+    lineHeight: 0.92
+  case-title:
+    fontFamily: "Manrope, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(3rem, 8vw, 5rem)"
+    fontWeight: 800
+    lineHeight: 1
+  result-metric:
+    fontFamily: "Manrope, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(2.5rem, 5vw, 3.5rem)"
+    fontWeight: 700
+    lineHeight: 1
+  article:
+    fontFamily: "Manrope, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(2.25rem, 5vw, 3.25rem)"
+    fontWeight: 700
+    lineHeight: 1.1
 rounded:
   md: "12px"
   panel: "1.5rem"
@@ -154,7 +240,12 @@ A three-band sacred palette on void — never a rainbow, never a second accent f
 - **Headline** (700, `clamp(2.25rem, 5vw, 2.875rem)`): Section titles (`display-title`).
 - **Title** (700, ~1.5rem): Card and panel titles.
 - **Body** (400, 1rem, 1.55 lh): Support copy; prefer ~45–70ch.
+- **Page title** (800, `clamp(2.75rem, 8vw, 5.5rem)`, tracked uppercase): Inner-page heroes.
+- **Lead** (400, 1.125rem): Longer support copy.
+- **Subtitle** (600, 1.25rem): Secondary headings.
+- **Small** (400, 0.875rem): Nav links, footer links, meta.
 - **Label** (500, ~0.8125rem): Buttons, badges, meta.
+- **XS** (500, 0.75rem): Compact chips and column labels.
 
 ### Named Rules
 **The One Family Rule.** Manrope (or an approved geometric successor applied globally) for all UI. Do not mix Inter/Roboto/system-default stacks as the face of the product.
@@ -217,6 +308,16 @@ Fixed, transparent until scroll then frosted void blur. Brand mark centered or l
 
 ### Signature: Tripundra Mark
 Three horizontal bars (ash-bright, ash, Shiva blue) on a void rounded square. Always preserve band order and relative lengths (top widest → bottom shortest). Do not recolor bands arbitrarily; do not replace with generic AI glyphs.
+
+### Operate kit
+Product UIs keep this palette, Manrope, pills, and flat tonal depth. Density may tighten. Do not invent a second theme.
+
+- **Tables:** Void canvas, hairline `line` rules, muted header labels, ink body. No zebra glow, no card-in-card rows.
+- **Sidebar / tool nav:** Void-elevated rail, quiet ash-muted labels, one ash-bright primary action. Current item marked with ink, not a blue wash.
+- **Toasts / status:** Short ash-bright or muted copy on void-elevated. Error uses ink + a clear sentence, not color alone. Blue is for focus, not success chrome.
+- **Empty states:** One sentence, one primary action. No illustration theater or fabricated metrics.
+- **Disabled:** Lower contrast via muted ink, keep the control named. Do not hide the only path forward.
+- **Density:** Marketing keeps ~4rem section gaps. Operate may use `spacing.sm` / `spacing.md` stacks inside the same `page-max` and gutter.
 
 ## Do's and Don'ts
 

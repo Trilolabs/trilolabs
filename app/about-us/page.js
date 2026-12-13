@@ -1,7 +1,6 @@
 import PageEnd from "../components/PageEnd";
 import SectionBadgeMark from "../components/SectionBadgeMark";
 import PageHero from "../components/PageHero";
-import StatCounter from "../components/StatCounter";
 import { ABOUT_PAGE } from "../content";
 
 export const metadata = {
@@ -11,7 +10,7 @@ export const metadata = {
 };
 
 export default function AboutUsPage() {
-  const { hero, whoWeAre, metrics } = ABOUT_PAGE;
+  const { hero, whoWeAre, proofs } = ABOUT_PAGE;
 
   return (
     <main id="main">
@@ -32,16 +31,13 @@ export default function AboutUsPage() {
           <p className="who__body">{whoWeAre.body}</p>
         </div>
 
-        <ul className="who__metrics" aria-label="About metrics">
-          {metrics.map((stat) => (
-            <li className="about-stat reveal" key={stat.label}>
-              <p className="about-stat__label">{stat.label}</p>
-              <p className="about-stat__value">
-                <StatCounter value={stat.value} suffix={stat.suffix} />
+        <ul className="who__metrics" aria-label="Shipped work">
+          {proofs.map((proof) => (
+            <li className="about-stat reveal" key={proof.href}>
+              <p className="about-stat__label">
+                <a href={proof.href}>{proof.label}</a>
               </p>
-              {stat.description ? (
-                <p className="about-stat__desc">{stat.description}</p>
-              ) : null}
+              <p className="about-stat__desc">{proof.detail}</p>
             </li>
           ))}
         </ul>

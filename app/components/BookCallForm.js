@@ -2,13 +2,14 @@
 
 import { useState } from "react";
 
-import { BOOK_CALL } from "../content";
+import { BOOK_CALL, MAIL } from "../content";
 
 export default function BookCallForm() {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [service, setService] = useState(BOOK_CALL.services[0]);
   const [message, setMessage] = useState("");
+  const [status, setStatus] = useState("idle");
 
   function onSubmit(e) {
     e.preventDefault();
@@ -22,7 +23,13 @@ export default function BookCallForm() {
     const href = `mailto:info@trilolabs.com?subject=${encodeURIComponent(
       "Book a call — Trilolabs"
     )}&body=${encodeURIComponent(body)}`;
-    window.location.href = href;
+
+    try {
+      window.location.href = href;
+      setStatus("opened");
+    } catch {
+      setStatus("fallback");
+    }
   }
 
   return (
@@ -85,6 +92,25 @@ export default function BookCallForm() {
       <button className="btn btn--pill btn--pill-lg" type="submit">
         {BOOK_CALL.fields.submit}
       </button>
+
+      {status === "opened" ? (
+        <p className="book-form__status" role="status">
+          Your mail app should open with this request. If it does not, write to{" "}
+          <a href={MAIL}>info@trilolabs.com</a>.
+        </p>
+      ) : null}
+
+      {status === "fallback" ? (
+        <p className="book-form__status book-form__status--error" role="alert">
+          The mail app did not open. Send the same details to{" "}
+          <a href={MAIL}>info@trilolabs.com</a>.
+        </p>
+      ) : null}
+
+      <p className="book-form__hint">
+        Prefer email? Write to <a href={MAIL}>info@trilolabs.com</a>. This form
+        only prepares a message on your device; nothing is stored on our site.
+      </p>
     </form>
   );
 }

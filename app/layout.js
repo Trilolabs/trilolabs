@@ -1,9 +1,16 @@
+import { Manrope } from "next/font/google";
 import Script from "next/script";
 import Chrome from "./components/Chrome";
 import Experience from "./components/Experience";
 import { COMPANY } from "./content";
 import { SITE_URL } from "./site";
 import "./globals.css";
+
+const manrope = Manrope({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800"],
+  display: "swap",
+});
 
 const siteUrl = SITE_URL;
 const logoUrl = `${siteUrl}/brand/logo.svg`;
@@ -94,24 +101,32 @@ const organizationJsonLd = {
   },
 };
 
+const websiteJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "Trilolabs",
+  url: siteUrl,
+  publisher: {
+    "@type": "Organization",
+    name: COMPANY.legalName,
+    logo: logoUrl,
+  },
+};
+
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" className={manrope.className}>
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin="anonymous"
-        />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
-          rel="stylesheet"
-        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(organizationJsonLd),
+          }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(websiteJsonLd),
           }}
         />
       </head>

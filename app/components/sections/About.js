@@ -1,5 +1,4 @@
 import SectionBadgeMark from "../SectionBadgeMark";
-import StatCounter from "../StatCounter";
 import { ABOUT } from "../../content";
 
 export default function About() {
@@ -30,25 +29,22 @@ export default function About() {
             decoding="async"
           />
           <div className="about__panel-stat">
-            <p className="about__panel-value">
-              <StatCounter
-                value={ABOUT.panelStat.value}
-                suffix={ABOUT.panelStat.suffix}
-              />
+            <p className="about__panel-label">{ABOUT.panelProof.label}</p>
+            <p className="about__panel-value about__panel-value--proof">
+              {ABOUT.panelProof.value}
             </p>
-            <p className="about__panel-label">{ABOUT.panelStat.label}</p>
-            <p className="about__panel-desc">{ABOUT.panelStat.description}</p>
+            <p className="about__panel-desc">{ABOUT.panelProof.description}</p>
           </div>
         </div>
 
         <div className="about__lower reveal">
           <p className="about__body">{ABOUT.body}</p>
-          <ul className="about__stats" aria-label="Studio metrics">
-            {ABOUT.stats.map((stat) => (
-              <li className="about-stat" key={stat.label}>
-                <p className="about-stat__label">{stat.label}</p>
+          <ul className="about__stats" aria-label="Shipped work">
+            {ABOUT.proofs.map((proof) => (
+              <li className="about-stat" key={proof.href}>
+                <p className="about-stat__label">{proof.detail}</p>
                 <p className="about-stat__value">
-                  <StatCounter value={stat.value} suffix={stat.suffix} />
+                  <a href={proof.href}>{proof.label}</a>
                 </p>
               </li>
             ))}

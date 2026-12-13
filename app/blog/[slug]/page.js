@@ -35,7 +35,7 @@ export default async function BlogPostPage({ params }) {
           <div className="article__meta">
             <span className="blog-card__tag">{post.tag}</span>
             <span>{post.readTime}</span>
-            <span>{post.date}</span>
+            {post.date ? <span>{post.date}</span> : null}
           </div>
           <h1 className="article__title">{post.title}</h1>
           <p className="article__excerpt">{post.excerpt}</p>

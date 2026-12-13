@@ -10,6 +10,8 @@ export default function sitemap() {
     "/case-studies",
     "/blog",
     "/book-a-call",
+    "/privacy",
+    "/terms",
   ].map((path) => ({
     url: `${SITE_URL}${path || "/"}`,
     lastModified,
