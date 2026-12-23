@@ -4,9 +4,9 @@ const nextConfig = {
   async redirects() {
     return [
       {
-        source: "/:path*",
+        source: "/:path((?!\\.well-known/).*)",
         has: [{ type: "host", value: "trilolabs.com" }],
-        destination: "https://www.trilolabs.com/:path*",
+        destination: "https://www.trilolabs.com/:path",
         permanent: true,
       },
     ];
